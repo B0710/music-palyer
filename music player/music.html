@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="music.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- LEFT SECTION -->
+  <div class="left">
+    <h2>All Songs</h2>
+
+    <input type="text" placeholder="Search song..." onkeyup="searchSong(this.value)">
+
+    <select onchange="filterSongs(this.value)">
+      <option value="all">All Genres</option>
+      <option value="hiphop">Hip Hop</option>
+      <option value="rock">Rock</option>
+      <option value="pop">Pop</option>
+    </select>
+
+    <ul id="allSongs"></ul>
+  </div>
+
+  <!-- CENTER SECTION -->
+  <div class="center">
+    <h2>Now Playing</h2>
+
+    <div class="card">
+      <img id="songImage" />
+      <h3 id="songName">Select a Song</h3>
+      <p id="artistName">Artist</p>
+
+      <audio id="audio"></audio>
+
+      <div class="controls">
+        <button onclick="prevSong()">⏮</button>
+        <button onclick="playPause()">▶ / ⏸</button>
+        <button onclick="nextSong()">⏭</button>
+      </div>
+
+      <div id="spotifyEmbed"></div>
+
+      <button class="add" onclick="addToPlaylist()">Add to Playlist</button>
+    </div>
+  </div>
+
+  <!-- RIGHT SECTION -->
+  <div class="right">
+    <h2>Create Playlist</h2>
+    <input type="text" id="playlistInput" placeholder="Enter playlist name">
+    <button onclick="createPlaylist()">Create Playlist</button>
+
+    <h2>Your Playlists</h2>
+    <div id="playlists"></div>
+
+    <h2>Playlist Songs</h2>
+    <ul id="playlistSongs"></ul>
+  </div>
+</div>
+
+<button class="themeToggle" onclick="toggleTheme()">Dark / Light Mode</button>
+
+<script src="music.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left, .right {
+  width: 25%;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 2px solid #ccc;
+}
+
+.center {
+  width: 50%;
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  background: #aa0000;
+  padding: 20px;
+  border-radius: 12px;
+  width: 60%;
+  margin: auto;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.controls button, .add {
+  padding: 10px;
+  margin: 8px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+.add {
+  background: white;
+  font-weight: bold;
+}
+
+.left input, .right input, select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+ul li {
+  padding: 10px;
+  background: #0099cc;
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.themeToggle {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px;
+  cursor: pointer;
+}
